@@ -1,0 +1,85 @@
+@media(max-width:991px){
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding-top:140px;
+
+}
+
+.hero-left h1{
+
+    font-size:55px;
+
+}
+
+.hero-left h2{
+
+    font-size:28px;
+
+}
+
+.circle{
+
+    width:280px;
+
+    height:280px;
+
+}
+
+.navbar{
+
+    padding:20px 5%;
+
+}
+
+.nav-links{
+
+    display:none;
+
+}
+
+}
+
+@media(max-width:600px){
+
+
+.hero-left h1{
+
+    font-size:42px;
+
+}
+
+.hero-left h3{
+
+    font-size:22px;
+
+}
+
+.hero-left p{
+
+    font-size:15px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.about-card,
+.project-card,
+.contact-box{
+
+    width:100%;
+
+}
+
+
+}

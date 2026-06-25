@@ -1,0 +1,16 @@
+.about-card,
+.skill-box,
+.project-card,
+.contact-box{
+opacity:0;
+transform:translateY(80px);
+transition:all 1s ease;
+}
+
+.about-card.show,
+.skill-box.show,
+.project-card.show,
+.contact-box.show{
+opacity:1;
+transform:translateY(0);
+}

@@ -1,0 +1,42 @@
+.contact{
+min-height:80vh;
+}
+
+.contact-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.contact-box{
+width:320px;
+background:#1e293b;
+padding:40px 30px;
+border-radius:20px;
+text-align:center;
+transition:0.4s;
+border:1px solid transparent;
+}
+
+.contact-box:hover{
+transform:translateY(-12px);
+border:1px solid #38bdf8;
+box-shadow:0 0 25px rgba(56,189,248,0.4);
+}
+
+.contact-box i{
+font-size:45px;
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+.contact-box h3{
+font-size:25px;
+margin-bottom:15px;
+}
+
+.contact-box p{
+color:#cbd5e1;
+line-height:1.8;
+}

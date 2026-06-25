@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dharmik Sarvaiya | Portfolio</title>
+
+<!-- MAIN CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/style.css') }}">
+
+<!-- NAVBAR CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/navbar.css') }}">
+
+<!-- HERO CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/hero.css') }}">
+
+<!-- ABOUT CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/about.css') }}">
+
+<!-- SKILLS CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/skills.css') }}">
+
+<!-- PROJECT CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/projects.css') }}">
+
+<!-- CONTACT CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/contact.css') }}">
+
+<!-- FOOTER CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/footer.css') }}">
+
+<!-- ANIMATION CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/animations.css') }}">
+
+<!-- RESPONSIVE CSS -->
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/responsive.css') }}">
+
+<!-- FONT AWESOME -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+
+<body>
+
+    <div id="particles-js"></div>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+
+<div class="logo">
+    Sarvaiya Dharmik.
+</div>
+
+<ul class="nav-links">
+
+    <li><a href="#home">Home</a></li>
+
+    <li><a href="#about">About</a></li>
+
+    <li><a href="#skills">Skills</a></li>
+
+    <li><a href="#projects">Projects</a></li>
+
+    <li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+
+
+<div class="hero-left">
+
+    <h3>Hello, It's Me</h3>
+
+    <h1>Dharmik Sarvaiya</h1>
+
+    <h2>
+        <span id="typing"></span>
+    </h2>
+
+    <p>
+        Passionate Python Flask Developer
+        focused on building modern web
+        applications and learning AI/ML.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="#projects" class="btn">
+            View Projects
+        </a>
+
+        <a href="{{ url_for('static', filename='resume/resume.pdf') }}"
+        class="btn-outline" download>
+
+        Download Resume
+
+</a>
+    </div>
+
+    <!-- SOCIAL -->
+
+    <div class="social-icons">
+
+        <a href="https://github.com/SarvaiyaDharmik"
+        target="_blank">
+
+            <i class="fa-brands fa-github"></i>
+
+        </a>
+
+        <a href="https://www.linkedin.com/in/dharmik-sarvaiya-333252373/"
+        target="_blank">
+
+            <i class="fa-brands fa-linkedin"></i>
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- HERO RIGHT -->
+
+<div class="hero-right">
+
+
+<div class="circle">
+
+    <img src="{{ url_for('static',
+    filename='images/avatar.jpeg') }}">
+
+</div>
+
+
+</div>
+
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about" id="about">
+
+
+<div class="section-title">
+
+    <h2>About Me</h2>
+
+    <span>Who I Am</span>
+
+</div>
+
+<div class="about-container">
+
+    <div class="about-card">
+
+        <i class="fa-solid fa-user-graduate"></i>
+
+        <h3>Education</h3>
+
+        <p>
+            BCA Semester 6 student passionate
+            about modern web development.
+        </p>
+
+    </div>
+
+    <div class="about-card">
+
+        <i class="fa-solid fa-code"></i>
+
+        <h3>Development</h3>
+
+        <p>
+            Developing modern websites using
+            Flask, Python, HTML and CSS.
+        </p>
+
+    </div>
+
+    <div class="about-card">
+
+        <i class="fa-solid fa-brain"></i>
+
+        <h3>Goal</h3>
+
+        <p>
+            Focused on becoming AI/ML Developer
+            and software engineer.
+        </p>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- ================= SKILLS SECTION ================= -->
+
+<section class="skills" id="skills">
+
+
+<div class="section-title">
+
+    <h2>My Skills</h2>
+
+    <span>Technical Skills</span>
+
+</div>
+
+<div class="skills-container">
+
+    <!-- SKILL -->
+
+    <div class="skill-box">
+
+        <h3>Python</h3>
+
+        <div class="skill-bar">
+
+            <div class="skill-fill python"></div>
+
+        </div>
+
+    </div>
+
+    <!-- SKILL -->
+
+    <div class="skill-box">
+
+        <h3>HTML / CSS</h3>
+
+        <div class="skill-bar">
+
+            <div class="skill-fill html"></div>
+
+        </div>
+
+    </div>
+
+    <!-- SKILL -->
+
+    <div class="skill-box">
+
+        <h3>JavaScript</h3>
+
+        <div class="skill-bar">
+
+            <div class="skill-fill js"></div>
+
+        </div>
+
+    </div>
+
+    <!-- SKILL -->
+
+    <div class="skill-box">
+
+        <h3>Flask & MySQL</h3>
+
+        <div class="skill-bar">
+
+            <div class="skill-fill flask"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- ================= PROJECT SECTION ================= -->
+
+<section class="projects" id="projects">
+
+
+<div class="section-title">
+
+    <h2>Projects</h2>
+
+    <span>My Recent Work</span>
+
+</div>
+
+<div class="projects-container">
+
+    <!-- PROJECT 1 -->
+
+    <div class="project-card">
+
+        <div class="project-image">
+
+            <img src="{{ url_for('static',
+            filename='images/project1.jpg') }}">
+
+        </div>
+
+        <div class="project-content">
+
+            <h3>Ramnath Caterers</h3>
+
+            <p>
+                Catering website developed using
+                PHP & MySQL with booking functionality.
+            </p>
+
+            <div class="project-buttons">
+
+                <a href="http://localhost/Ramnath_Catrace"
+                target="_blank">
+
+                Live Demo
+
+                </a>
+
+                <a href="#">
+
+                GitHub
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PROJECT 2 -->
+
+    <div class="project-card">
+
+        <div class="project-image">
+
+            <img src="{{ url_for('static',
+            filename='images/project2.jpg') }}">
+
+        </div>
+
+        <div class="project-content">
+
+            <h3>Catering Management System</h3>
+
+            <p>
+                Developed using Python Flask & MySQL
+                with modern responsive dashboard.
+            </p>
+
+            <div class="project-buttons">
+
+                <a href="http://127.0.0.1:5001/"
+                target="_blank">
+             
+                Live Demo
+     
+                </a>
+                <a href="#">
+
+                GitHub
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+<!-- PROJECT 3 -->
+
+    <div class="project-card">
+
+        <div class="project-image">
+
+            <img src="{{ url_for('static',
+            filename='images/project3.png') }}">
+
+        </div>
+
+        <div class="project-content">
+
+            <h3>WhatsApp Appointment Reminder</h3>
+
+            <p>
+                Developed using Python Flask & MySQL
+                with modern responsive dashboard.
+            </p>
+
+            <div class="project-buttons">
+
+                <a href="http://127.0.0.1:5002/"
+                target="_blank">
+
+                Live Demo
+
+                </a>
+                <a href="#">
+
+                GitHub
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact" id="contact">
+
+<div class="section-title">
+
+    <h2>Contact Me</h2>
+
+    <span>Get In Touch</span>
+
+</div>
+
+<div class="contact-container">
+
+    <div class="contact-box">
+
+        <i class="fa-solid fa-envelope"></i>
+
+        <h3>Email</h3>
+
+        <p>
+            sarvaiyadharmik8906@gmail.com
+        </p>
+
+    </div>
+
+    <div class="contact-box">
+
+        <i class="fa-solid fa-phone"></i>
+
+        <h3>Phone</h3>
+
+        <p>
+            +91 6354339281
+        </p>
+
+    </div>
+
+    <div class="contact-box">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h3>Location</h3>
+
+        <p>
+            Gujarat, India
+        </p>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<p>
+    © 2026 Dharmik Sarvaiya | All Rights Reserved
+</p>
+
+
+</footer>
+
+
+<!-- TYPING JS -->
+
+<script src="{{ url_for('static',
+filename='js/typing.js') }}"></script>
+
+<!-- MAIN JS -->
+
+<script src="{{ url_for('static',
+filename='js/script.js') }}"></script>
+
+<!-- MAIN JS -->
+
+<script src="{{ url_for('static',
+filename='js/script.js') }}"></script>
+
+<!-- PARTICLES JS -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<!-- PARTICLES FILE -->
+<script src="{{ url_for('static',
+filename='js/particles.js') }}"></script>
+
+<!-- SCROLL ANIMATION -->
+<script src="{{ url_for('static',
+filename='js/scroll.js') }}"></script>
+
+</body>
+</html>
